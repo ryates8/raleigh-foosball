@@ -1,2 +1,7 @@
-User-Agent: *
-Disallow:
+User-agent: *
+Allow: /
+Disallow: /wp-includes/
+Disallow: /wp-json/
+Disallow: /wp-content/themes/
+
+Sitemap: https://ryates8.github.io/raleigh-foosball/sitemap.xml
